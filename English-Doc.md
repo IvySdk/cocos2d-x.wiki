@@ -98,7 +98,7 @@ Notice: Do not show full screen ads in onResume() and onPause() during the life 
  IvySDK.showBanner("default", IvySDK::AD_POS_MIDDLE_BOTTOM); // show banner at the center position
  IvySDK.closeBanner(); // close banner
  ```
-##4, Faceboo API and Callback 
+## 4, Faceboo API and Callback 
 If you want to use Facebook related functions, you should follow this:
 * Define sms callback function and sign in
 ```cpp
