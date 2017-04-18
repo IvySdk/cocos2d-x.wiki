@@ -85,7 +85,7 @@ IvySDK::showFullAd(IvySDK::AD_POS_GAME_CUSTOM); // you can customize the positio
 ```
 Notice: Do not show full screen ads in onResume() and onPause() during the life cycle of activity
 
-*Banner ads
+* Banner ads
 ```cpp
  static const int AD_POS_LEFT_TOP = 1;// show banner at the upper left position
  static const int AD_POS_MIDDLE_TOP = 3;// show banner at the middle top position
