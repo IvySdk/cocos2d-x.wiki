@@ -75,7 +75,7 @@ Welcome to the cocos2d-x wiki!
 ![](https://github.com/IvySdk/cocos2d-x/blob/master/assets/risesdk-cocos-f91ad.png)
 ## 3, ads API
 
-*Full screen ads (also called as Interstitial): needs to configure the specific position for ads display. We have pre-defined the following positions:
+* Full screen ads (also called as Interstitial): needs to configure the specific position for ads display. We have pre-defined the following positions:
 ```cpp
 IvySDK::showFullAd(IvySDK::AD_POS_GAME_START); // game start
 IvySDK::showFullAd(IvySDK::AD_POS_GAME_PAUSE); // game pause
