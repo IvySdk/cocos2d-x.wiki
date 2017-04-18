@@ -5,9 +5,9 @@ Welcome to the cocos2d-x wiki!
 ## 1,  Copy file and initialize Activity
 
 * Copy IvySDK.h and IvySDK.cpp in demo to the directory of source code in your project
-![Copy](assets/2.png)
+![](https://github.com/IvySdk/android/blob/master/assets/2.png)
 * copy risesdk.jar in demo to the same directory of your game project!
-![Copy](assets/1.png)
+![](https://github.com/IvySdk/android/blob/master/assets/1.png)
 
 * Initialize activity
 ```java
@@ -72,8 +72,7 @@ Welcome to the cocos2d-x wiki!
 ```
 
 ## 2, Add IvySDK.cpp to Android.mk
-![add src](assets/risesdk-cocos-f91ad.png)
-
+![](https://github.com/IvySdk/android/blob/master/assets/risesdk-cocos-f91ad.png)
 ##3，ads API
 
 *Full screen ads (also called as Interstitial): needs to configure the specific position for ads display. We have pre-defined the following positions:
