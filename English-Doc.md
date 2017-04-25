@@ -315,7 +315,14 @@ bool HelloWorld::init() {
   ...
 }
 ```
-
+* exit game
+```cpp
+IvySDK::onQuit();
+```
+* rate
+```cpp
+IvySDK::rateUs();
+```
 * Download
 ```cpp
 // download a bitmap and cache it with callback
